@@ -9,5 +9,6 @@ dependencies = [
     "notebook>=7.5.5",
     "opendp>=0.14.2",
     "polars==1.32.0",
-    "pyarrow>=23.0.1",
+    "pyarrow>=18.0.0",
+    "tmlt-analytics==0.20.2",
 ]
